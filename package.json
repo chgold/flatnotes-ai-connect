@@ -1,13 +1,32 @@
 {
   "name": "flatnotes-ai-connect",
-  "version": "1.0.0",
-  "description": "Flatnotes AI Connect — flat-file markdown notes tools: get note, create note, update note, delete note, search notes, list notes, list tags. Servio Protocol sidecar over the Flatnotes REST API.",
+  "version": "2.0.0",
+  "description": "Flatnotes AI Connect — Goldnat Servio sidecar for flatnotes (self-hosted markdown notes): read-only tools over its REST API (notes, outline, search, tags). Credential-line and URL redaction, hide-lists for tags and titles, no search highlights. OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["flatnotes", "notes", "markdown", "note-taking", "ai", "mcp", "servio"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "flatnotes",
+    "notes",
+    "markdown",
+    "note-taking",
+    "ai",
+    "mcp",
+    "servio"
+  ],
   "author": "Gold Technology",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/chgold/flatnotes-ai-connect.git" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chgold/flatnotes-ai-connect.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  }
 }
